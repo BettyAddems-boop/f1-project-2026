@@ -6,18 +6,21 @@
     <title>Formula 1</title>
     <style>
         * {
-            margin: 0;
+            margin: 0 auto;
             padding: 0;
             box-sizing: border-box;
             font-family: 'Arial', sans-serif;
+            
         }
         body {
             background-color: #0b0b0b;
             background-image: radial-gradient(#1a1a1a 1px,  transparent 1px); 
-            background-size: 20px 20px;
+            background-size: 30px 30px;
             color: #ffffff;
-            line-height: 1.6;
+            line-height: 1.9;
             overflow-x: hidden;
+            padding-left: 10%;
+            padding-right: 10%;
         }
 
         header {
@@ -26,7 +29,7 @@
             text-align: center;
             border-bottom: 5px solid #ffffff33;
             box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-            width: 100%;
+                      
         }
 
         header h1 {
@@ -59,7 +62,7 @@
         }
 
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(car.png) center/cover no-repeat;
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url(car.png) center/cover no-repeat;
             background-size: cover;
             background-position: center;
             height: 70vh;
@@ -83,8 +86,7 @@
             -webkit-text-stroke: 0.3px red;
         }
 
-
-
+       
        .card-body-flex {
     display: flex;
     align-items: center;
@@ -109,147 +111,12 @@
      object-fit: cover;
   }
   .about.card:hover { 
-     transform: translateY(-10px) scale(1.02);
-     box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
-     border: 1px solid #ffd700;
+     transform: translateY(-10px) scale(1.05);
+     box-shadow: 0 0 20px #ffd700, 0 0 40px rgba(255, 215, 0, 0.6);
+     border: 2px solid #ffd700;
      transition: 0.3s ease;
   }
-
-
-
   
-
-
-
-  .team-card.mercedes:hover {
-     transform: scale(1.02);
-     box-shadow: 0 0 25px rgba(0, 210, 190, 0.7);
-     border: 1px solid #00d2be;
-  
-
-  .team-card.mercedes:hover 
-  .history-text {
-    color: #fff;
-    text-shadow: 0 0 10px #00d2be;
-  }
-     
-
-  .history-text {
-    flex: 1 1 300px;
-    font-size: 1rem;
-    line-height: 1.8;
-    color: #ccc;
-    transition: 0.3s;
-    text-align: justify;
-}
-
-.car-image-side {
-    flex: 1 1 300px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-}
-    
-
-
-
-.team-card.ferrari:hover {
-    transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 0 30px rgba(239, 26, 45, 0.8); 
-    border: 1px solid #ef1a2d;
-    cursor: pointer;
-}
-
-.team-card.ferrari:hover .history-text {
-    color: white;
-    text-shadow: 0 0 10px #ef1a2d, 0 0 20px #ef1a2d;
-    transition: 0.3s;
-}
-       
-.history-text {
-    flex: 1 1 300px;
-    font-size: 0.9rem;
-    line-height: 1.4;
-    color: #ccc;
-    transition: 0.3s;
-}
-
-.car-image-side {
-    flex: 1 1 300px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-}
-    
-
-
-
-.team-card.mclaren:hover {
-    transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 0 35px rgba(255, 128, 0, 0.8);
-    border: 1px solid #FF8000;
-    cursor: pointer;
-}
-
-.team-card.mclaren:hover .history-text {
-    color: white;
-    text-shadow: 0 0 10px #FF8000;
-    transition: 0.3s;
-  
- }
-
-.history-text {
-    flex: 1 1 300px;
-    font-size: 0.9rem;
-    line-height: 1.4;
-    color: #ccc;
-    transition: 0.3s;
-}
-
-.car-image-side {
-    flex: 1  1 300px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-  
-} 
-   
-
-
-     
-.team-card.red-bull:hover {
-    transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 0 60px #3671c6;
-    border: 2px solid #3671c6;
-    cursor: pointer;
-    position: relative;
-    z-index: 999;
-}
-
-.team-card.redbull:hover .history-text {
-    color: white;
-    text-shadow: 0 0 10px #3671c6, 0 0 20px #3671c6;
-    transition: 0.3s;
-
-} 
-
-.history-text {
-    flex: 1 1 300px;
-    font-size: 0.9rem;
-    line-height: 1.4;
-    color: #ccc;
-    transition: 0.3s;
-}
-
-.car-image-side {
-    flex: 1  1 300px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-  
-} 
-   
-
       .card:hover {
             transform: scale(1.02);
             box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
@@ -280,17 +147,21 @@
             margin-bottom: 15px;
         }
 
-        footer {
-            background-color: #111;
-            text-align: center;
-            padding: 20px;
-            margin-top: 20px;
-        }
 
-        footer p {
-            color: #aaa;
-        }
+      footer {
+    background-color: #000000; 
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #333; 
+    margin-top: 50px;
+}
 
+footer p {
+    color: #aaaaaa;
+    font-size: 0.8rem;
+    font-family: Arial, sans-serif;
+}
+       
         @media (max-width: 768px) {
             .hero h2 {
                 font-size: 2rem;
@@ -659,6 +530,7 @@
             <p><strong>Jun</strong> 12-14</p>
             <p><strong>Barcelona catalunya</strong></p>
             <p class="venue">66 laps</p>
+           <div id="
         </div>
 
 <div class="schedule-card">
@@ -750,10 +622,8 @@
             <p><strong>Abu Dhabi</strong></p>
             <p class="venue">58 laps</p>
         </div>
-
-
     </div>
-</section>
+    </section>
 
 
      <style>
@@ -1121,6 +991,88 @@
        <a herf="news1.html" class-link">
 
 
+
+        <div class="news-card">
+            <div class="news-image">
+                <img src="AAAmax.png" alt="Verstappen Red Bull">
+            </div>
+    <div class="news-content">
+                <h3> Verstappen serious about  retirement</h3>
+                <p class="news-time">Verstappen doubling down on his promiseto quit f1 if the change to 60/40 split isn't made for 2027. Max Verstappen is 100% serious on his leaving F1 if changes aren't made, currently Ferrari and Audi oppose the changes while honda is reported to be on the fence but for the changes to go through two of the three final suppliers will need to be vote yes. </p>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="news-card">
+            <div class="news-image">
+                <img src="AAAtoto.png" alt="toto">
+            </div>
+    <div class="news-content">
+                <h3>Mercedes sets new ground rull</h3>
+                <p class="news-time">Toto Wolf has given antonelli and russell a new rule after the canadian sprint race where the pair got a bit heated.according to reportes toto has created anew grand rule called "THE MAX VERSTAPPEN RULE" where he is literally telling the drivers to think what would max do? when they are tring to thke each other.</p>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="news-card">
+            <div class="news-image">
+                <img src="AAgeorge.png" alt="george">
+            </div>
+    <div class="news-content">
+                <h3>George Russell punished </h3>
+                <p class="news-time">George has recived his punishment from the stewards for throwing his headrest after retiring from the Canadian grand prix.when george's car stopped,out of anger he threw his headrest onto a live track this obviously could have been very dangerous and george apologised to the stewardes during his meeting after the race and  even offered to apologise publicly as he beleives it wasn't setting a good example so he recived a 5000 euro fine suspended for 12 months.</p>
+            </div>
+        </div>
+
+
+
+
+
+       <div class="news-card">
+            <div class="news-image">
+                <img src="AAbottas.png" alt="bottas">
+            </div>
+    <div class="news-content">
+                <h3>Bottas could get dropped</h3>
+                <p class="news-time">Cadillac could drop Bottas if he doesn't improve in MONACO.according to sky italia the team is very disappointed with Bottas's performance so far in the season. the Finns's current best placement is 13th so he's yet to score any points that being said neither has perez so  they joined by Aston Martin with zero points.so colton Herta is the best possible that would replace him,although for that to happen Herta would need to secure afew more super license points before he's allowed to participate in F1. </p>
+            </div>
+        </div>
+
+
+
+
+       <div class="news-card">
+            <div class="news-image">
+                <img src="AAAkimi.png" alt="kimi">
+            </div>
+    <div class="news-content">
+                <h3>Ferrari the team to beat in monaco</h3>
+                <p class="news-time">Kimi Antonelli believes Ferrari will be the team to beat in MONACO and there is a few reason for it.Ferrari has one of the best low speed down forces on the grid which will allow them to take the Monaco streets better than most of other teams and that's  partly thanks to the  winglet on the back of their car, they also boast asmaller turbo than the other teams which can spool up faster allowing them to take advantage of the shorter straights. Antonelli also says it will be interesting to see how we do there and because mercedes still does have RAW POWER even though monoco isn't apower circute.</p>
+            </div>
+        </div>
+
+
+
+
+       <div class="news-card">
+            <div class="news-image">
+                <img src="AAteam.png" alt="team">
+            </div>
+    <div class="news-content">
+                <h3>Mercedes Engine banned next week</h3>
+                <p class="news-time">As The FIA confirmed earlier in the year the mercedes power unit will be banned starting in Monaco. the Marcedes compression ratio trick raised its engine ratio above the allowed level without actually breaking the regulations but this will no longer be tolerated. mercedes will have to change how their engine workes and its reported that mercedes will lose up to three tenths of  pace per lap with out the loophole. </p>
+            </div>
+        </div>
+
+
+
+
 <div class="news-card">
             <div class="news-image">
                 <img src="AAollie.png" alt="ollie">
@@ -1133,6 +1085,7 @@
 
 
 
+
 <div class="news-card">
             <div class="news-image">
                 <img src="AApierre.png" alt="pierre">
@@ -1142,6 +1095,8 @@
                 <p class="news-time">Canada Pierre Gasly knows Alpine have work to do, despite coming home in the points in Montreal.After qualifying 14th for the Canadian Grand Prix, Pierre Gasly looked in for a difficult afternoon at the Circuit Gilles Villeneuve. But the Frenchman put in a strong drive to climb into the points on Sunday and finish eighth, which he was quick to call “damage limitation.”</p>
             </div>
         </div>
+
+
 
 
         <div class="news-card">
@@ -1166,6 +1121,9 @@
             </div>
         </div>
 
+
+
+
         <div class="news-card">
             <div class="news-image">
                 <img src="AAmax.png" alt="Verstappen Red Bull">
@@ -1175,6 +1133,9 @@
                 <p class="news-time">Max Verstappen claimed the final step on the podium in the Canadian Grand Prix after some of his rivals suffered problems.Max Verstappen believes Red Bull "can do better" despite the Dutchman taking his first podium of the season during the Canadian Grand Prix, calling his third-place finish "a great result".</p>
             </div>
         </div>
+
+
+
 
 
   <style>
@@ -1246,6 +1207,19 @@
 }
 
 </style>
- 
+
+    </body>
+     </html>
+
+
+
+
+
+
+
+
+
+
+
 
 
